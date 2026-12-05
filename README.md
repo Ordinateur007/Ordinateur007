@@ -1,5 +1,5 @@
 # Hi there, I'm Royale Pascale MOUNTOU-MOUKENTO 👋 
-### 🎓 L1 Génie Logiciel @ Institut Supérieur d'Informatique (ISI) Dakar
+### 🎓 L2 Génie Logiciel @ Institut Supérieur d'Informatique (ISI) Dakar
 
 Passionnée par l'ingénierie logicielle et la résolution de problèmes complexes, je construis des bases solides en développement, algorithmique et gestion de données. Je documente mon parcours et mes projets sur GitHub au fur et à mesure de mon apprentissage !
 
